@@ -1,0 +1,20 @@
+# Secretos: NUNCA subir a GitHub
+.streamlit/secrets.toml
+.env
+
+# Bases de datos locales y copias de seguridad
+*.db
+*.sqlite
+data/*.db
+respaldo_iso14001_*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
